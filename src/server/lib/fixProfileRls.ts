@@ -13,12 +13,12 @@ interface FixRlsResponse {
 
 /**
  * This function is deprecated and no longer needed
- * The external API (helixgeneralhardware.com/api.php) handles all security policy management
+ * The external API (minerotrading.com/api.php) handles all security policy management
  *
  * @returns Response indicating this operation is no longer supported
  */
 export async function fixProfileRls(
-  apiUrl: string = 'https://helixgeneralhardware.com/api.php',
+  apiUrl: string = 'https://minerotrading.com/api.php',
   authToken?: string
 ): Promise<FixRlsResponse> {
   return {

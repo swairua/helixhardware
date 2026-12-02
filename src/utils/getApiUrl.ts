@@ -31,7 +31,7 @@ export function getClientApiUrl(): string {
   // Development mode: use full URL with current hostname
   const fullUrl = typeof window !== 'undefined'
     ? `${window.location.protocol}//${window.location.hostname}${window.location.port ? ':' + window.location.port : ''}/api.php`
-    : 'https://helixgeneralhardware.com/api.php'; // Fallback for SSR
+    : 'https://minerotrading.com/api.php'; // Fallback for SSR
 
   return fullUrl;
 }

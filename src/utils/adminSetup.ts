@@ -1,9 +1,9 @@
 /**
  * Admin Setup Utility - External API Version
- * Uses helixgeneralhardware.com/api.php for admin user creation
+ * Uses minerotrading.com/api.php for admin user creation
  */
 
-const EXTERNAL_API_URL = import.meta.env.VITE_EXTERNAL_API_URL || 'https://helixgeneralhardware.com/api.php';
+const EXTERNAL_API_URL = import.meta.env.VITE_EXTERNAL_API_URL || 'https://minerotrading.com/api.php';
 
 export interface CreateAdminOptions {
   email: string;

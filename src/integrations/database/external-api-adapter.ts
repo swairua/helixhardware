@@ -1,6 +1,6 @@
 /**
  * External MySQL API Adapter
- * Communicates with helixgeneralhardware.com/api.php MySQL backend
+ * Communicates with minerotrading.com/api.php MySQL backend
  */
 
 import type {
@@ -32,7 +32,7 @@ export class ExternalAPIAdapter implements IDatabase {
 
       this.apiBase = this.externalApiUrl;
 
-      console.log('✅ Using external API at https://helixgeneralhardware.com/api.php');
+      console.log('✅ Using external API at https://minerotrading.com/api.php');
       console.log('📡 API endpoint:', this.apiBase);
 
       // NOTE: We no longer cache the token on construction.

@@ -1,6 +1,6 @@
 /**
  * Unified API Client
- * Direct integration with https://helixgeneralhardware.com/api.php
+ * Direct integration with https://minerotrading.com/api.php
  * Replaces all Supabase calls
  */
 

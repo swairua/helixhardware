@@ -171,7 +171,7 @@ export default function DeliveryNotes() {
         number: noteToDelete.delivery_note_number || noteToDelete.delivery_number
       });
 
-      const response = await fetch('https://helixgeneralhardware.com/api.php', {
+      const response = await fetch('https://minerotrading.com/api.php', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

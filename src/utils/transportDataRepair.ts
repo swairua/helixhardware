@@ -19,7 +19,7 @@ export interface TransportFinanceRecord {
 export interface TransportPaymentRecord {
   id: string;
   trip_id?: string;
-  amount?: number;
+  payment_amount?: number;
   payment_date?: string;
   payment_method?: string;
   reference_number?: string;
@@ -56,8 +56,10 @@ export function fixPaymentStatus(
   payments: TransportPaymentRecord[] = []
 ): TransportFinanceRecord {
   const relatedPayments = payments.filter(p => p.trip_id === record.id);
-  const totalPaid = relatedPayments.reduce((sum, p) => sum + (p.amount || 0), 0);
-  const expectedStatus = totalPaid >= (record.selling_price || 0) ? 'paid' : 'unpaid';
+  const totalPaid = relatedPayments.reduce((sum, p) => sum + (p.payment_amount || 0), 0);
+  const sellingPrice = record.selling_price || 0;
+  const expectedStatus =
+    totalPaid >= sellingPrice ? 'paid' : totalPaid > 0 ? 'pending' : 'unpaid';
 
   return {
     ...record,

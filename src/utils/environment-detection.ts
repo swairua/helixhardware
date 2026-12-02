@@ -144,7 +144,7 @@ function getAPIBaseURLInternal(): string {
   }
 
   // Cloud hostname in development mode: use remote API as default
-  const remoteApiUrl = 'https://helixgeneralhardware.com/api.php';
+  const remoteApiUrl = 'https://minerotrading.com/api.php';
   console.log('[ENV_DETECT] ☁️  Cloud hosting detected (${hostname}) - using remote API:', remoteApiUrl);
   return remoteApiUrl;
 }

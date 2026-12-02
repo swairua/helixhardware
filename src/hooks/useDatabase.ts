@@ -2305,9 +2305,9 @@ export function useDeleteTransportPayment() {
   const queryClient = useQueryClient();
 
   return useMutation({
-    mutationFn: async ({ id }: { id: string }) => {
+    mutationFn: async (id: string) => {
       const db = getDatabase();
-      const { data, error } = await db.delete('transport_payments', { id });
+      const { data, error } = await db.delete('transport_payments', id);
 
       if (error) {
         throw error;

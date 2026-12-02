@@ -18,5 +18,5 @@ app.get('*', (req, res) => {
 
 app.listen(PORT, () => {
   console.log(`🚀 Server running on http://localhost:${PORT}`);
-  console.log(`📍 External API: ${process.env.VITE_EXTERNAL_API_URL || 'helixgeneralhardware.com/api.php'}`);
+  console.log(`📍 External API: ${process.env.VITE_EXTERNAL_API_URL || 'minerotrading.com/api.php'}`);
 });

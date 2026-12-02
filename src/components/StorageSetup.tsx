@@ -5,7 +5,7 @@ import { AlertTriangle, CheckCircle } from 'lucide-react';
 
 /**
  * StorageSetup Component (DISABLED)
- * File uploads now use direct API at helixgeneralhardware.com/api.php?action=upload
+ * File uploads now use direct API at minerotrading.com/api.php?action=upload
  * See: src/utils/directFileUpload.ts
  */
 export default function StorageSetup() {

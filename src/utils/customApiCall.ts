@@ -7,7 +7,7 @@ export async function callCustomApiAction(action: string, data: any) {
   const apiUrl = import.meta.env.VITE_EXTERNAL_API_URL || 
     (typeof window !== 'undefined' && window.location.origin ? 
       `${window.location.origin}/api.php` : 
-      'https://helixgeneralhardware.com/api.php');
+      'https://minerotrading.com/api.php');
 
   try {
     const response = await fetch(apiUrl, {
